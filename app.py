@@ -7,6 +7,7 @@ from flask import Flask, request, jsonify, render_template
 from flask_cors import CORS
 from scipy.sparse import hstack, csr_matrix
 import joblib
+from sentence_transformers import SentenceTransformer
 from openai import OpenAI
 
 # DOCX / PDF
@@ -35,7 +36,7 @@ CORS(app)
 # Load models 
 clf       = joblib.load('models/classification_model.pkl')
 tfidf_clf = joblib.load('models/tfidf.pkl')
-bert      = joblib.load('models/sentence_transformer.pkl')
+bert      = SentenceTransformer('all-MiniLM-L6-v2')
 jd_model  = joblib.load('models/jd_fit_model.pkl')
 jd_le     = joblib.load('models/jd_fit_label_encoder.pkl')
 ats_model = joblib.load('models/ats_model.pkl')
