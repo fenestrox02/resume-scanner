@@ -1,6 +1,6 @@
 # Resume Scanner
 
-Resume Scanner is an AI-powered Applicant Tracking System (ATS) that helps job seekers evaluate how well their resumes match a job description and enables recruiters to screen candidates efficiently.
+Resume Scanner is an end-to-end AI-powered Applicant Tracking System (ATS). It combines three independently trained ML pipelines — resume category classification, resume–JD fit matching, and ATS score prediction — with an LLM that reviews the result and writes recruiter-style feedback: matched and missing keywords, and prioritized, actionable recommendations. Job seekers get a clear read on how their resume stacks up against a specific job description; recruiters get a bulk-screening mode that ranks a batch of candidates and exports a shortlist to CSV.
 
 ## Features
 
